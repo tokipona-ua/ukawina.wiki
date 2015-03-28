@@ -1,0 +1,7 @@
+kulupu Elomatan li wile e ni: ma Ukawina en ma Elopa li wan.
+
+sike suno luka luka tu wan la jan Mutapa toki kepeken ilo Tuwita e ni: "jan mute o, sina mute wile tawa ma Elopa la o kama tawa tomo suli o toki!". jan mute mute mute kama.
+
+tenpo pini la jan Janike li jan lawa ma Ukawina. ona li ike mute. ona wile ala e ni: ma Ukawina en ma Elopa li wan. ken la ona wile ma Ukawina en ma Losi li wan.
+
+jan Janike li toki tawa jan utala ona e ni: "o pakala jan Elomatan!". tenpo suli la jan utala pi jan Janike li pakala e jan Elomatan. jan Elomatan mute lili moli. jan Elomatan mute mute pakala.
