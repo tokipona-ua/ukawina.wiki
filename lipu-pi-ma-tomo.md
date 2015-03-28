@@ -1,37 +1,37 @@
 ni li lipu pi ma tomo pi ma Ukawina.
 
- * Алушта - **ma tomo ???**
- * Алчевськ - **ma tomo ???**
- * Бердичів - **ma tomo ???**
+ * Алушта - **ma tomo Aluta**
+ * Алчевськ - **ma tomo Aseku**
+ * Бердичів - **ma tomo Petisi**
  * Бердянськ - **ma tomo ???**
- * Біла Церква - **ma tomo ???**
+ * Біла Церква - **ma tomo Pilasewa**
  * Білгород-Дністровський - **ma tomo ???**
- * Бориспіль - **ma tomo ???**
- * Бровари - **ma tomo ???**
- * Вишневе - **ma tomo ???**
- * Вінниця - **ma tomo ???**
- * Вознесенськ - **ma tomo ???**
+ * Бориспіль - **ma tomo Polisupo**
+ * Бровари - **ma tomo Powali**
+ * Вишневе - **ma tomo Wisunewa**
+ * Вінниця - **ma tomo Winisa**
+ * Вознесенськ - **ma tomo Woneseku**
  * Володимир-Волинський - **ma tomo ???**
- * Горлівка - **ma tomo ???**
+ * Горлівка - **ma tomo Koliwaka**
  * Дніпродзержинськ - **ma tomo ???**
  * Дніпропетровськ - **ma tomo ???**
- * Донецьк - **ma tomo ???**
- * Дрогобич - **ma tomo ???**
- * Дунаївці - **ma tomo ???**
- * Євпаторія - **ma tomo ???**
- * Житомир - **ma tomo ???**
+ * Донецьк - **ma tomo Tonesuku**
+ * Дрогобич - **ma tomo Tokopi**
+ * Дунаївці - **ma tomo Tunajisi**
+ * Євпаторія - **ma tomo Epatoli**
+ * Житомир - **ma tomo Sitomi**
  * Жовті Води - **ma tomo ???**
- * Запоріжжя - **ma tomo ???**
- * Івано-Франківськ - **ma tomo ???**
+ * Запоріжжя - **ma tomo Sapolisija**
+ * Івано-Франківськ - **ma tomo Iwanofalankisuku ???**
  * Ізмаїл - **ma tomo ???**
  * Іллічівськ - **ma tomo ???**
  * Кам'янець-Подільський - **ma tomo ???**
- * Керч - **ma tomo ???**
- * Кіровоград - **ma tomo ???**
- * Ковель - **ma tomo ???**
- * Коломия - **ma tomo ???**
+ * Керч - **ma tomo Kesu**
+ * Кіровоград - **ma tomo Kilowaka**
+ * Ковель - **ma tomo Koweli**
+ * Коломия - **ma tomo Kolomija**
  * Комсомольськ - **ma tomo ???**
- * Коростень - **ma tomo ???**
+ * Коростень - **ma tomo Kolosuten**
  * Котовськ - **ma tomo ???**
  * Краматорськ - **ma tomo ???**
  * Кременчук - **ma tomo ???**
