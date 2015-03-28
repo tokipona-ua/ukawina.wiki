@@ -10,4 +10,5 @@ taso jan Elomatan li mute mute mute li pakala jan utala pi Janike. jan Janike li
 
 jan Kujilo (jan Putin) li jan lawa pi ma Losi. ona li ken e jan utala ona e ni: ona mute li kama jo e ma lili Kiwimu kepeken utala.
 
-sike suno luka luka tu tu tenpo mun tu wan la jan mute utala pi jan Kujilo li kama tawa e ma lili Kiwimu. ma lili Kiwimu li lon Ukawina.
+sike suno luka luka tu tu tenpo mun tu wan la jan mute utala pi jan Kujilo li kama tawa e ma lili Kiwimu. ma lili Kiwimu li lon ma Ukawina. jan Kujilo li tu e ma lili Kiwimu en ma Ukawina kepeken utala lili. jan Kujilo li wan e ma lili Kiwimu en ma Losi.
+
