@@ -12,3 +12,8 @@ jan Kujilo (jan Putin) li jan lawa pi ma Losi. ona li ken e jan utala ona e ni: 
 
 sike suno luka luka tu tu tenpo mun tu wan la jan mute utala pi jan Kujilo li kama tawa e ma lili Kiwimu. ma lili Kiwimu li lon ma Ukawina. jan Kujilo li tu e ma lili Kiwimu en ma Ukawina kepeken utala lili. jan Kujilo li wan e ma lili Kiwimu en ma Losi.
 
+jan utala Ukawina kan ala pini jan utala Losi tan e ni: tenpo pini la kulupu utala Ukawina li lili li jo ala ilo utala mute li jo ala mani mute.
+
+sike suno luka luka tu tu tenpo seli la jan Poloku kama jan lawa pi ma Ukawina. tenpo ni la jan Kujilo li wile alasa ma lili Tonesu en ma lili Lukasu. ona tu li lon kin ma Ukawina.
+
+taso kulupu utala Ukawina li kama mute li kama jo mani mute en ilo utala mute.
