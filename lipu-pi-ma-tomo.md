@@ -1,80 +1,27 @@
 ni li lipu pi ma tomo pi ma Ukawina.
 
- * Алушта - **ma tomo Aluta**
- * Алчевськ - **ma tomo Aseku**
- * Бердичів - **ma tomo Petisi**
- * Бердянськ - **ma tomo ???**
- * Біла Церква - **ma tomo Pilasewa**
- * Білгород-Дністровський - **ma tomo ???**
- * Бориспіль - **ma tomo Polisupo**
- * Бровари - **ma tomo Powali**
- * Вишневе - **ma tomo Wisunewa**
- * Вінниця - **ma tomo Winisa**
- * Вознесенськ - **ma tomo Woneseku**
- * Володимир-Волинський - **ma tomo ???**
- * Горлівка - **ma tomo Koliwaka**
- * Дніпродзержинськ - **ma tomo ???**
- * Дніпропетровськ - **ma tomo ???**
- * Донецьк - **ma tomo Tonesuku**
- * Дрогобич - **ma tomo Tokopi**
- * Дунаївці - **ma tomo Tunajisi**
- * Євпаторія - **ma tomo Epatoli**
- * Житомир - **ma tomo Sitomi**
- * Жовті Води - **ma tomo ???**
- * Запоріжжя - **ma tomo Sapolisija**
- * Івано-Франківськ - **ma tomo Iwanofalankisuku ???**
- * Ізмаїл - **ma tomo ???**
- * Іллічівськ - **ma tomo ???**
- * Кам'янець-Подільський - **ma tomo ???**
- * Керч - **ma tomo Kesu**
- * Кіровоград - **ma tomo Kilowaka**
- * Ковель - **ma tomo Koweli**
- * Коломия - **ma tomo Kolomija**
- * Комсомольськ - **ma tomo ???**
- * Коростень - **ma tomo Kolosuten**
- * Котовськ - **ma tomo Kotosu**
- * Краматорськ - **ma tomo Kamatosu**
- * Кременчук - **ma tomo Kemensu**
- * Кривий Ріг - **ma tomo ???**
- * Лубни - **ma tomo ???**
- * Луганськ - **ma tomo Lukasu**
- * Луцьк - **ma tomo ???**
- * Львів - **ma tomo Liwi**
- * Макіївка - **ma tomo ???**
- * Маріуполь - **ma tomo ???**
- * Мелітополь - **ma tomo ???**
- * Миколаїв - **ma tomo Mikolaji**
- * Миргород - **ma tomo Mikolo**
- * Мукачеве - **ma tomo Mukasewe**
- * Ніжин - **ma tomo Nisini**
- * Нікополь - **ma tomo Nikopoli**
- * Нова Каховка - **ma tomo ???**
- * Новоград-Волинський - **ma tomo ???**
- * Обухів - **ma tomo ???**
- * Одеса - **ma tomo Otesa**
- * Олександрія - **ma tomo ???**
- * Павлоград - **ma tomo ???**
- * Первомайськ(Миколаїв) - **ma tomo ???**
- * Полтава - **ma tomo Potawa**
- * Рівне - **ma tomo Liwane**
- * Севастополь - **ma tomo Sepatopo**
- * Сєверодонецьк - **ma tomo ???**
- * Сімферополь - **ma tomo Sipelopu**
- * Славута - **ma tomo Lawuta**
- * Сміла - **ma tomo Mila**
- * Сторожинець - **ma tomo Tolosinesu**
- * Стрий - **ma tomo ???**
- * Суми - **ma tomo Sumi**
- * Тернопіль - **ma tomo Tenopoli**
- * Ужгород - **ma tomo Usikolo**
- * Умань - **ma tomo Umani**
- * Феодосія - **ma tomo Peotosi**
- * Харків - **ma tomo Kaluki**
- * Херсон - **ma tomo Keliso**
- * Хмельницький - **ma tomo ???**
- * Черкаси - **ma tomo ???**
- * Чернівці - **ma tomo ???**
- * Чернігів - **ma tomo Seniki**
- * Шостка - **ma tomo ???**
- * Южноукраїнськ - **ma tomo ???**
- * Ялта - **ma tomo Jaluta**
+ * Вінниця (Vinnitsa) - **ma tomo Winisa**
+ * Дніпропетровськ (Dnipropetrovsk) - **ma tomo**
+ * Донецьк (Donetsk) - **ma tomo Tonesu**
+ * Житомир (Zhytomir) - **ma tomo Sitomi**
+ * Запоріжжя (Zaporizhya) - **ma tomo Sapolisija**
+ * Івано-Франківськ (Ivano-Frankivsk) - **ma tomo Iwanofankisu**
+ * Київ (Kyiv) - **ma tomo Kije**
+ * Кіровоград (Kirivograd) - **ma tomo Kilokulatu**
+ * Луганськ (Lugansk) - **ma tomo Lukasu**
+ * Луцьк (Lutsk) - **ma tomo Lusi**
+ * Львів (Lviv) - **ma tomo Liwi**
+ * Миколаїв (Mykolaiv) - **ma tomo Mikolaji**
+ * Одеса (Odesa)- **ma tomo Otesa**
+ * Полтава (Poltava) - **ma tomo Potawa**
+ * Рівне (Rivne) - **ma tomo Liwin**
+ * Симферополь (Simferopol) - **ma tomo Sipelopo**
+ * Суми (Sumy) - **ma tomo Sumi**
+ * Тернопіль (Ternopil) - **ma tomo Tenopili**
+ * Ужгород (Uzhgorod) - **ma tomo Usikolo**
+ * Харків (Kharkiv) - **ma tomo Kaliki**
+ * Херсон (Kherson) - **ma tomo Keson**
+ * Хмельницький (Khmelnitski) - **ma tomo Kimelinisi**
+ * Черкаси (Cherkasy) - **ma tomo Sekasi**
+ * Чернігів (Chernigiv) - **ma tomo Seniki**
+ * Чернівці (Chernivtsi) - **ma tomo Seniwisi**
