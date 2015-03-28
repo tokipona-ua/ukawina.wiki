@@ -9,3 +9,5 @@ jan Janike li toki tawa jan utala ona e ni: "o pakala jan Elomatan!". tenpo suli
 taso jan Elomatan li mute mute mute li pakala jan utala pi Janike. jan Janike li weka. jan Tusino li kama e jan lawa pi ma Ukawina.
 
 jan Kujilo (jan Putin) li jan lawa pi ma Losi. ona li ken e jan utala ona e ni: ona mute li kama jo e ma lili Kiwimu kepeken utala.
+
+sike suno luka luka tu tu tenpo mun tu wan la jan mute utala pi jan Kujilo li kama tawa e ma lili Kiwimu. ma lili Kiwimu li lon Ukawina.
