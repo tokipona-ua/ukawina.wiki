@@ -32,49 +32,49 @@ ni li lipu pi ma tomo pi ma Ukawina.
  * Коломия - **ma tomo Kolomija**
  * Комсомольськ - **ma tomo ???**
  * Коростень - **ma tomo Kolosuten**
- * Котовськ - **ma tomo ???**
- * Краматорськ - **ma tomo ???**
- * Кременчук - **ma tomo ???**
+ * Котовськ - **ma tomo Kotosu**
+ * Краматорськ - **ma tomo Kamatosu**
+ * Кременчук - **ma tomo Kemensu**
  * Кривий Ріг - **ma tomo ???**
  * Лубни - **ma tomo ???**
- * Луганськ - **ma tomo ???**
+ * Луганськ - **ma tomo Lukasu**
  * Луцьк - **ma tomo ???**
- * Львів - **ma tomo ???**
+ * Львів - **ma tomo Liwi**
  * Макіївка - **ma tomo ???**
  * Маріуполь - **ma tomo ???**
  * Мелітополь - **ma tomo ???**
- * Миколаїв - **ma tomo ???**
- * Миргород - **ma tomo ???**
- * Мукачеве - **ma tomo ???**
- * Ніжин - **ma tomo ???**
- * Нікополь - **ma tomo ???**
+ * Миколаїв - **ma tomo Mikolaji**
+ * Миргород - **ma tomo Mikolo**
+ * Мукачеве - **ma tomo Mukasewe**
+ * Ніжин - **ma tomo Nisini**
+ * Нікополь - **ma tomo Nikopoli**
  * Нова Каховка - **ma tomo ???**
  * Новоград-Волинський - **ma tomo ???**
  * Обухів - **ma tomo ???**
- * Одеса - **ma tomo ???**
+ * Одеса - **ma tomo Otesa**
  * Олександрія - **ma tomo ???**
  * Павлоград - **ma tomo ???**
  * Первомайськ(Миколаїв) - **ma tomo ???**
- * Полтава - **ma tomo ???**
- * Рівне - **ma tomo ???**
- * Севастополь - **ma tomo ???**
+ * Полтава - **ma tomo Potawa**
+ * Рівне - **ma tomo Liwane**
+ * Севастополь - **ma tomo Sepatopo**
  * Сєверодонецьк - **ma tomo ???**
- * Сімферополь - **ma tomo ???**
- * Славута - **ma tomo ???**
- * Сміла - **ma tomo ???**
- * Сторожинець - **ma tomo ???**
+ * Сімферополь - **ma tomo Sipelopu**
+ * Славута - **ma tomo Lawuta**
+ * Сміла - **ma tomo Mila**
+ * Сторожинець - **ma tomo Tolosinesu**
  * Стрий - **ma tomo ???**
- * Суми - **ma tomo ???**
- * Тернопіль - **ma tomo ???**
- * Ужгород - **ma tomo ???**
- * Умань - **ma tomo ???**
- * Феодосія - **ma tomo ???**
- * Харків - **ma tomo ???**
- * Херсон - **ma tomo ???**
+ * Суми - **ma tomo Sumi**
+ * Тернопіль - **ma tomo Tenopoli**
+ * Ужгород - **ma tomo Usikolo**
+ * Умань - **ma tomo Umani**
+ * Феодосія - **ma tomo Peotosi**
+ * Харків - **ma tomo Kaluki**
+ * Херсон - **ma tomo Keliso**
  * Хмельницький - **ma tomo ???**
  * Черкаси - **ma tomo ???**
  * Чернівці - **ma tomo ???**
- * Чернігів - **ma tomo ???**
+ * Чернігів - **ma tomo Seniki**
  * Шостка - **ma tomo ???**
  * Южноукраїнськ - **ma tomo ???**
- * Ялта - **ma tomo ???**
+ * Ялта - **ma tomo Jaluta**
