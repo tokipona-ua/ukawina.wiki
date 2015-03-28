@@ -5,3 +5,7 @@ sike suno luka luka tu wan la jan Mutapa toki kepeken ilo Tuwita e ni: "jan mute
 tenpo pini la jan Janike li jan lawa ma Ukawina. ona li ike mute. ona wile ala e ni: ma Ukawina en ma Elopa li wan. ken la ona wile ma Ukawina en ma Losi li wan.
 
 jan Janike li toki tawa jan utala ona e ni: "o pakala jan Elomatan!". tenpo suli la jan utala pi jan Janike li pakala e jan Elomatan. jan Elomatan mute lili moli. jan Elomatan mute mute pakala.
+
+taso jan Elomatan li mute mute mute li pakala jan utala pi Janike. jan Janike li weka. jan Tusino li kama e jan lawa pi ma Ukawina.
+
+jan Kujilo (jan Putin) li jan lawa pi ma Losi. ona li ken e jan utala ona e ni: ona mute li kama jo e ma lili Kiwimu kepeken utala.
